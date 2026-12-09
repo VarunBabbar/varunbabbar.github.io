@@ -29,10 +29,10 @@ My research focuses on making machine learning models more interpretable, reliab
 </div>
 
 <ul>
+  <li style="margin-bottom: 8px;"><b>Foundation models for tabular data</b> - mechanistic interpretability, inductive biases, uncovering regimes where interpretable models perform better, and prior-data fitted networks (PFNs)</li>
   <li style="margin-bottom: 8px;"><b>Interpretable models via discrete optimization</b> — fast algorithms for near-optimal decision trees and rule-based models on tabular datasets <i>(<b>ICML 2025 Oral</b>; <b>3 ICML 2026 papers, including 1 Spotlight</b>)</i></li>
   <li style="margin-bottom: 8px;"><b>Human-aligned uncertainty quantification</b> — prediction sets and risk control optimized for joint human-machine collaboration <i>(<b>IJCAI 2022 Oral</b>; <b>NeurIPS 2022 Workshop</b>)</i></li>
   <li style="margin-bottom: 8px;"><b>Understanding distribution shifts</b> - diagnostic tools that explain distribution shifts in tabular, time series, and vision datasets <i>(<b>JMLR 2025</b>)</i></li>
-  <li style="margin-bottom: 8px;"><b>Foundation models for tabular data</b> - mechanistic interpretability, inductive biases, uncovering regimes where interpretable models perform better</li>
 </ul>
 
 ---
