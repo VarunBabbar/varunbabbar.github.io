@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <div style="text-align: justify">
-Hi! I'm Varun Babbar, a <b>PhD candidate in Machine Learning at Duke University</b>, advised by <a href="https://users.cs.duke.edu/~cynthia/">Cynthia Rudin</a>. I also work closely with <a href="https://www.seltzer.com/margo/">Margo Seltzer</a>. This summer, I was a Research Scientist Intern in the AI Foundations team at <b>Capital One</b> New York, training specialized foundation models (prior-data fitted networks)for tabular data.
+Hi! I'm Varun Babbar, a <b>PhD candidate in Machine Learning at Duke University</b>, advised by <a href="https://users.cs.duke.edu/~cynthia/">Cynthia Rudin</a>. I also work closely with <a href="https://www.seltzer.com/margo/">Margo Seltzer</a>. This summer, I was a Research Scientist Intern in the AI Foundations team at <b>Capital One</b> New York, training specialized foundation models (Prior-data Fitted Networks) for tabular data.
 </div>
 <br>
 <div style="text-align: justify">
