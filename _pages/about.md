@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <div style="text-align: justify">
-Hi! I'm Varun Babbar, a <b>PhD candidate in Machine Learning at Duke University</b>, advised by <a href="https://users.cs.duke.edu/~cynthia/">Cynthia Rudin</a>. I also work closely with <a href="https://www.seltzer.com/margo/">Margo Seltzer</a>. I'm currently a Research Scientist Intern in the AI Foundations team at <b>Capital One</b> New York, training specialized foundation models for tabular data.
+Hi! I'm Varun Babbar, a <b>PhD candidate in Machine Learning at Duke University</b>, advised by <a href="https://users.cs.duke.edu/~cynthia/">Cynthia Rudin</a>. I also work closely with <a href="https://www.seltzer.com/margo/">Margo Seltzer</a>. This summer, I was a Research Scientist Intern in the AI Foundations team at <b>Capital One</b> New York, training specialized foundation models (prior-data fitted networks)for tabular data.
 </div>
 <br>
 <div style="text-align: justify">
@@ -25,11 +25,11 @@ I graduated from the <b>University of Cambridge</b> in 2022 with a BA + MEng in 
 ## Research Interests
 
 <div style="text-align: justify">
-My research focuses on making machine learning models more interpretable, reliable, and actionable in real-world settings. I develop methods that balance predictive performance with transparency, including:
+My research focuses on developing prediction algorithms that perform well on high dimensional data, are interpretable, and enable enhanced model selection.
 </div>
 
 <ul>
-  <li style="margin-bottom: 8px;"><b>Foundation models for tabular data</b> - mechanistic interpretability, inductive biases, uncovering regimes where interpretable models perform better, and prior-data fitted networks (PFNs)</li>
+  <li style="margin-bottom: 8px;"><b>Foundation models for tabular data (current direction)</b> - mechanistic interpretability, inductive biases, uncovering regimes where interpretable models perform better, and prior-data fitted networks (PFNs). </li>
   <li style="margin-bottom: 8px;"><b>Interpretable models via discrete optimization</b> — fast algorithms for near-optimal decision trees and rule-based models on tabular datasets <i>(<b>ICML 2025 Oral</b>; <b>3 ICML 2026 papers, including 1 Spotlight</b>)</i></li>
   <li style="margin-bottom: 8px;"><b>Human-aligned uncertainty quantification</b> — prediction sets and risk control optimized for joint human-machine collaboration <i>(<b>IJCAI 2022 Oral</b>; <b>NeurIPS 2022 Workshop</b>)</i></li>
   <li style="margin-bottom: 8px;"><b>Understanding distribution shifts</b> - diagnostic tools that explain distribution shifts in tabular, time series, and vision datasets <i>(<b>JMLR 2025</b>)</i></li>
